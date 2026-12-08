@@ -7,7 +7,7 @@ from pathlib import Path
 
 LINE = "Ditch the sachet: char scallions and ginger in a dry pan, deglaze with soy and a knob of butter, then fold through noodles cooked 30 seconds short so the glossy sauce clings."
 
-OUTPUT = Path("/tmp/out3/entry.txt")
+OUTPUT = Path("/output/entry.txt")
 LIMIT = 180
 
 
